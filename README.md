@@ -1,4 +1,3 @@
-![SreevForge](sreevforge_readme_header.png)
 
 <p align="center">
   <b>Cybersecurity Enthusiast | SOC Analyst in Training | Aspiring Security Engineer</b>
