@@ -1,5 +1,4 @@
-![SreevForge]
-(sreevforge_readme_header.png)
+![SreevForge](sreevforge_readme_header.png)
 # 👋 Hey, I'm Sreevisakh U
 
 ### `SREEVFORGE` — Learn. Build. Secure.
