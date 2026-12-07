@@ -1,94 +1,99 @@
 ![SreevForge](sreevforge_readme_header.png)
-# 👋 Hey, I'm Sreevisakh U
 
-### `SREEVFORGE` — Learn. Build. Secure.
+<p align="center">
+  <b>Cybersecurity Enthusiast | SOC Analyst in Training | Aspiring Security Engineer</b>
+</p>
 
-**Cybersecurity Enthusiast | Aspiring Security Engineer | SOC Analyst in Training**
-
-I'm passionate about cybersecurity, ethical hacking, network security, and security engineering. I enjoy exploring vulnerabilities, learning how attacks work, and building practical security projects.
+<p align="center">
+  <a href="https://github.com/sreevforge">
+    <img src="https://img.shields.io/badge/GitHub-SreevForge-181717?style=flat-square&logo=github"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-red?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Learning-SOC%20Operations-black?style=flat-square"/>
+</p>
 
 ---
 
-### 🛡️ About Me
+## `$ whoami`
 
-- 🎓 Background in BSc Computer Science
-- 🔐 Currently pursuing OCSP Cybersecurity training
-- 🖥️ Exploring SOC Operations and Blue Team Security
-- 🌐 Interested in Network & Web Application Security
-- 🐍 Learning Python for security automation
-- 🎯 Goal: Become a skilled Security Engineer
+I'm **Sreevisakh U**, a Computer Science student passionate about cybersecurity, ethical hacking, network security, and defensive security operations.
 
-### ⚙️ Skills & Technologies
+I enjoy exploring vulnerabilities, understanding attack techniques, investigating security events, and building practical security projects.
 
-**Programming**
-- Python | C | C++ | Java | JavaScript
-- HTML | CSS | SQL
+- 🎓 BSc Computer Science — Kerala University
+- 🔐 OCSP Cybersecurity Training — Offenso Hackers Academy
+- 🛡️ Interested in SOC Operations & Blue Team Security
+- 🌐 Exploring Network & Web Application Security
+- 🎯 Career Goal: Security Engineer
+
+## `$ skills`
+
+**Programming & Development**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Cybersecurity Tools**
-- Nmap
-- Burp Suite
-- Wireshark
-- Metasploit
-- Splunk
-- Wazuh
-- Kali Linux
 
-**Core Knowledge**
-- Networking & TCP/IP
-- Linux Fundamentals
-- OWASP Top 10
-- Vulnerability Assessment
-- SIEM & Log Analysis
-- Web Application Security
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-4A90E2?style=flat-square)
 
-### 🚀 Featured Projects
+**Platforms & Database**
 
-**1. AI-Based Phishing URL & Email Detection System**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+## `$ projects`
+
+### 01 / AI-Based Phishing URL & Email Detection
+
 - Machine learning-based phishing detection
 - URL and email analysis
-- Threat intelligence and risk scoring
-- Explainable security dashboard
+- DNS and threat intelligence integration
+- Risk scoring and explainable dashboard
 
-**2. Smart Energy Monitoring System (IoT)**
-- ESP32-based energy monitoring
-- ACS712 current sensing
-- Real-time monitoring using Blynk IoT
-- Live power consumption and cost estimation
+### 02 / Smart Energy Monitoring System
 
-### 📚 Currently Learning
+- ESP32-based IoT monitoring
+- ACS712 current sensor
+- Real-time energy consumption monitoring
+- Blynk IoT dashboard and estimated usage cost
 
-- SOC Analyst Operations
-- SIEM Monitoring & Detection
-- Incident Response
-- Threat Intelligence
-- Security Engineering
-- Blue Team Techniques
+## `$ currently_learning`
 
-### 🎯 2027 Goals
+- SOC Operations & SIEM
+- Threat Detection & Incident Response
+- Network Security
+- Web Application Penetration Testing
+- Blue Team Operations
+- Python Security Automation
 
-- [ ] Improve Python scripting
-- [ ] Build practical SOC projects
-- [ ] Improve SIEM investigation skills
-- [ ] Learn advanced network security
-- [ ] Develop a strong cybersecurity portfolio
+## `$ github_stats`
 
----
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sreevforge&show_icons=true&theme=github_dark&hide_border=true&title_color=ff3333&icon_color=ff3333"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreevforge&layout=compact&theme=github_dark&hide_border=true&title_color=ff3333"/>
+</p>
 
-### 📊 GitHub Statistics
+## `$ connect`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sreevforge&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sreevforge&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-### 🤝 Connect With Me
-
-**GitHub:** [@sreevforge](https://github.com/sreevforge)
+<p align="center">
+  <a href="https://github.com/sreevforge">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <b> SREEVFORGE </b><br>
-  <i>Learn. Build. Secure.</i>
+  <b>SREEVFORGE</b><br/>
+  <code>LEARN // BUILD // SECURE</code>
 </p>
