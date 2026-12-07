@@ -52,20 +52,20 @@ I enjoy exploring vulnerabilities, understanding attack techniques, investigatin
 
 ## `$ projects`
 
-### 01 / AI-Based Phishing URL & Email Detection
-
-- Machine learning-based phishing detection
-- URL and email analysis
-- DNS and threat intelligence integration
-- Risk scoring and explainable dashboard
-
-### 02 / Smart Energy Monitoring System
+### 01 / Smart Energy Monitoring System
 
 - ESP32-based IoT monitoring
 - ACS712 current sensor
 - Real-time energy consumption monitoring
 - Blynk IoT dashboard and estimated usage cost
 
+### 02 / Scholarly Bytes
+
+- Web-based school meal management system
+- Simplified school meal information management
+- User-friendly and responsive interface
+- Built using HTML, CSS, JavaScript and MySQL
+- 
 ## `$ currently_learning`
 
 - SOC Operations & SIEM
