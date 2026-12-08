@@ -23,7 +23,7 @@ Computer Science | Cybersecurity
 Aspiring Security Engineer
 ```
 
-I'm a Computer Science student focused on cybersecurity, developing practical skills through hands-on labs and security projects.
+I'm a Computer Science graduate focused on cybersecurity, developing practical skills through hands-on labs and security projects.
 
 My interests include Security Engineering, SOC operations, network security, and vulnerability assessment.
 
