@@ -1,101 +1,142 @@
+ <div align="center">
 
-<p align="center">
-  <b>Cybersecurity Enthusiast | SOC Analyst in Training | Aspiring Security Engineer</b>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:3b0000,100:9b0000&height=180&section=header&text=SREEVFORGE&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=LEARN%20%2F%2F%20BUILD%20%2F%2F%20SECURE&descAlignY=60&descSize=16" width="100%"/>
 
-<p align="center">
-  <a href="https://github.com/sreevforge">
-    <img src="https://img.shields.io/badge/GitHub-SreevForge-181717?style=flat-square&logo=github"/>
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-red?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Learning-SOC%20Operations-black?style=flat-square"/>
-</p>
+<a href="https://github.com/sreevforge">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=FF3333&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Aspiring+Security+Engineer;SOC+%7C+Network+Security+%7C+Threat+Detection;Learning+%2F%2F+Building+%2F%2F+Securing" alt="Typing SVG"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=sreevforge&label=PROFILE+VIEWS&color=8B0000&style=for-the-badge" alt="Profile views"/>
+
+</div>
 
 ---
 
-## `$ whoami`
+## `01 // WHOAMI`
 
-I'm **Sreevisakh U**, a Computer Science student passionate about cybersecurity, ethical hacking, network security, and defensive security operations.
+```bash
+┌──(sreevforge㉿github)-[~]
+└─$ whoami
 
-I enjoy exploring vulnerabilities, understanding attack techniques, investigating security events, and building practical security projects.
+Sreevisakh U
+Computer Science | Cybersecurity
+Aspiring Security Engineer
+```
 
-- 🎓 BSc Computer Science — Kerala University
-- 🔐 OCSP Cybersecurity Training — Offenso Hackers Academy
-- 🛡️ Interested in SOC Operations & Blue Team Security
-- 🌐 Exploring Network & Web Application Security
-- 🎯 Career Goal: Security Engineer
+I'm a Computer Science student focused on cybersecurity, developing practical skills through hands-on labs and security projects.
 
-## `$ skills`
+My interests include Security Engineering, SOC operations, network security, and vulnerability assessment.
+
+## `02 // TECHNICAL ARSENAL`
+
+**Security & Networking**
+
+![Security](https://img.shields.io/badge/Security-8B0000?style=flat-square)
+![SOC](https://img.shields.io/badge/SOC_Operations-111111?style=flat-square)
+![Networking](https://img.shields.io/badge/Networking-8B0000?style=flat-square)
+![OWASP](https://img.shields.io/badge/OWASP-111111?style=flat-square)
+![Active Directory](https://img.shields.io/badge/Active_Directory-8B0000?style=flat-square)
+
+**Security Tools**
+
+![Nmap](https://img.shields.io/badge/Nmap-111111?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-8B0000?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-111111?style=flat-square)
+![Splunk](https://img.shields.io/badge/Splunk-8B0000?style=flat-square)
+![Wazuh](https://img.shields.io/badge/Wazuh-111111?style=flat-square)
+![Metasploit](https://img.shields.io/badge/Metasploit-8B0000?style=flat-square)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-111111?style=flat-square)
+![SQLMap](https://img.shields.io/badge/SQLMap-8B0000?style=flat-square)
 
 **Programming & Development**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square)
+![C](https://img.shields.io/badge/C-8B0000?style=flat-square)
+![C++](https://img.shields.io/badge/C++-111111?style=flat-square)
+![Java](https://img.shields.io/badge/Java-8B0000?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-8B0000?style=flat-square)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-8B0000?style=flat-square)
 
-**Cybersecurity Tools**
+## `03 // FEATURED PROJECTS`
 
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-4A90E2?style=flat-square)
+### 🔴 TRACEFORGE
+**Current Cybersecurity Project**
 
-**Platforms & Database**
+A practical cybersecurity project focused on developing Security Engineering and SOC-related skills.
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+### ⚡ Smart Energy Monitoring System
+**ESP32 | Embedded C | Blynk IoT**
 
-## `$ projects`
+- Real-time electrical parameter monitoring.
+- Energy usage and estimated electricity cost display.
+- Remote monitoring using Blynk IoT.
 
-### 01 / Smart Energy Monitoring System
+### 💻 Scholarly Bites
+**Web Development**
 
-- ESP32-based IoT monitoring
-- ACS712 current sensor
-- Real-time energy consumption monitoring
-- Blynk IoT dashboard and estimated usage cost
+- Web-based school meal scheme project.
+- Focused on school meal information and management.
 
-### 02 / Scholarly Bytes
+## `04 // HANDS-ON LABS`
 
-- Web-based school meal management system
-- Simplified school meal information management
-- User-friendly and responsive interface
-- Built using HTML, CSS, JavaScript and MySQL
-- 
-## `$ currently_learning`
+```text
+[+] SIEM monitoring and SPL queries
+[+] Network reconnaissance and packet analysis
+[+] OWASP Top 10 security testing
+[+] SQL Injection and XSS lab testing
+[+] Active Directory fundamentals
+[+] Linux security and command-line operations
+```
 
-- SOC Operations & SIEM
-- Threat Detection & Incident Response
-- Network Security
-- Web Application Penetration Testing
-- Blue Team Operations
-- Python Security Automation
+## `05 // CURRENT MISSION`
 
-## `$ github_stats`
+```bash
+> Security Engineering
+> SOC Analysis
+> Threat Detection & Investigation
+> Network Security
+> Practical Security Automation
+```
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sreevforge&show_icons=true&theme=github_dark&hide_border=true&title_color=ff3333&icon_color=ff3333"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreevforge&layout=compact&theme=github_dark&hide_border=true&title_color=ff3333"/>
-</p>
+## `06 // GITHUB ANALYTICS`
 
-## `$ connect`
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/sreevforge">
-    <img src="https://img.shields.io/badge/GitHub-SreevForge-black?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/in/sreevisakh-u-091950357/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sreevforge&show_icons=true&theme=transparent&hide_border=true&title_color=FF3333&icon_color=FF3333&text_color=CCCCCC&bg_color=00000000" alt="GitHub stats"/>
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreevforge&layout=compact&theme=transparent&hide_border=true&title_color=FF3333&text_color=CCCCCC&bg_color=00000000" alt="Top languages"/>
 
-<p align="center">
-  <b>SREEVFORGE</b><br/>
-  <code>LEARN // BUILD // SECURE</code>
-</p>
+<img src="https://streak-stats.demolab.com?user=sreevforge&theme=dark&hide_border=true&background=00000000&ring=FF3333&fire=FF3333&currStreakLabel=FF3333" alt="GitHub streak"/>
+
+</div>
+
+## `07 // CONTRIBUTION ACTIVITY`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sreevforge/sreevforge/output/snake.svg" alt="Contribution Snake Animation" width="100%"/>
+
+</div>
+
+## `08 // CONNECT`
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sreevisakh-u-091950357/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B0000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/sreevforge">
+<img src="https://img.shields.io/badge/GitHub-SreevForge-111111?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**LEARN // BUILD // SECURE**
+
+<sub>Building practical skills. One security challenge at a time.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:3b0000,100:080808&height=100&section=footer" width="100%"/>
+
+</div>
