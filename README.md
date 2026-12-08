@@ -86,7 +86,10 @@ I enjoy exploring vulnerabilities, understanding attack techniques, investigatin
 
 <p align="center">
   <a href="https://github.com/sreevforge">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-SreevForge-black?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sreevisakh-u-091950357/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
 
